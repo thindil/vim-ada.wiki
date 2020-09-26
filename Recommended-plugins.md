@@ -26,6 +26,15 @@ Each plugin should be listed in that format:
 
 `Plug 'pseewald/vim-anyfold'`
 
+## Todo.txt-vim
+**Website:** https://github.com/dbeniamine/todo.txt-vim
+
+**Description:** Todo.txt-vim is a plugin to manage todo.txt files it was initially designed by Freitass then forked and improved by David Beniamine.
+
+**Instalation:** 
+
+`Plug 'dbeniamine/todo.txt-vim'`
+
 ## VeBugger
 **Website:** https://github.com/idanarye/vim-vebugger
 
