@@ -17,24 +17,6 @@ Each plugin should be listed in that format:
 
 # List of recommended plugins
 
-## AnyFold
-**Website:** https://github.com/pseewald/vim-anyfold
-
-**Description:** Generic folding mechanism and motion based on indentation. Fold anything that is structured into indented blocks. Quickly navigate between blocks.
-
-**Instalation:** 
-
-`Plug 'pseewald/vim-anyfold'`
-
-## Todo.txt-vim
-**Website:** https://github.com/dbeniamine/todo.txt-vim
-
-**Description:** Todo.txt-vim is a plugin to manage todo.txt files it was initially designed by Freitass then forked and improved by David Beniamine.
-
-**Instalation:** 
-
-`Plug 'dbeniamine/todo.txt-vim'`
-
 ## VeBugger
 **Website:** https://github.com/idanarye/vim-vebugger
 
